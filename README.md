@@ -1,15 +1,21 @@
 # Marafone
 
 Play **Marafone** (Maraffa, Beccaccino), the card game from Romagna, against three bots, and
-review how you played. In Italian.
+review how you played. In Italian and English.
 
 **Play: <https://oldranda1414.github.io/marafone/>**
 
-On an iPhone, open the link in Safari and choose Share, then "Add to Home Screen". On
-Android, open it in Chrome and choose "Install app" from the menu. It then works without a
-connection. Matches stay on your phone: removing the app can delete them.
+**Android app: <https://github.com/Oldranda1414/marafone/releases/latest/download/marafone.apk>**
 
-This repository holds only the built app.
+This link always downloads the newest version. Open the file on the phone, and let the browser
+install apps if Android asks. It installs over an older version and keeps the matches. Only the
+Android app can play with people nearby, over Bluetooth.
+
+On an iPhone, open the first link in Safari and choose Share, then "Add to Home Screen". It then
+works without a connection. Matches stay on your phone: removing the app can delete them.
+
+This repository holds only the built app. Every release has the APK attached with the name
+`marafone.apk`, always the same, because the link above depends on it.
 
 ## Credits
 
