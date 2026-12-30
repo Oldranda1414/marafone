@@ -1,6 +1,6 @@
 // Service worker of the web version. vite.config.ts fills in the version and the files.
-const CACHE = 'marafone-0eaaca800578'
-const FILES = ["./","assets/index-C4_VSe-1.js","assets/marafone-engine-C5wcqnt1.js","assets/web-C94_bGt9.js","assets/web-Cl4OZwbi.js","assets/web-gCVGkc7G.js","assets/index-CGLkVQn9.css","assets/inter-latin-wght-normal-CYcOjjCb.woff2","apple-touch-icon.png","icon-192.png","icon-512.png","icon.svg","manifest.webmanifest"]
+const CACHE = 'marafone-2d84032b7141'
+const FILES = ["./","assets/index-CQ8oTurl.js","assets/marafone-engine-C5wcqnt1.js","assets/web-CWDw1VHj.js","assets/web-D1ltlJed.js","assets/web-DaZWMfnB.js","assets/index-DLylFhHf.css","assets/inter-latin-wght-normal-CYcOjjCb.woff2","apple-touch-icon.png","icon-192.png","icon-512.png","icon.svg","manifest.webmanifest"]
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(FILES.map((file) => new Request(file, { cache: 'reload' })))))
